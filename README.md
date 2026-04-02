@@ -1,30 +1,39 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=250&section=header&text=Mohammad%20Zaheer&fontSize=50&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Gulbarga,%20India&descAlignY=55&descSize=18&animation=twinkling&fontColor=fff)
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=600&lines=Hi+there!+I'm+Mohammad+Zaheer+%F0%9F%91%8B;Full+Stack+Developer;Building+ERP+and+LeadCRM+Systems;AI+and+ML+Enthusiast" alt="Typing SVG" />
+</h1>
 
-<p align="center">
-  <a href="https://github.com/zaheer7779">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=520&lines=Building+ERP+and+LeadCRM+Systems;AI+and+ML+Enthusiast;React+%7C+Java+%7C+React+Native+Developer;Turning+Ideas+Into+Reality" alt="Typing SVG" />
-  </a>
-</p>
+<h3 align="center">A passionate Full Stack Developer from Gulbarga, Karnataka, India</h3>
+
+<br/>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=zaheer7779&label=Visitors&color=6C63FF&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/zaheer7779?tab=followers"><img src="https://img.shields.io/github/followers/zaheer7779?label=Followers&style=for-the-badge&color=6C63FF" alt="Followers" /></a>
-  <a href="https://github.com/zaheer7779?tab=repositories"><img src="https://img.shields.io/github/stars/zaheer7779?label=Stars&style=for-the-badge&color=6C63FF" alt="Stars" /></a>
 </p>
 
 ---
 
-<img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="350" alt="coding gif"/>
+<table>
+<tr>
+<td width="55%">
 
-### &nbsp;About Me
+### 🙋‍♂️ About Me
 
-&nbsp;&nbsp;&nbsp;🔭 Currently building **ERP System** & **LeadCRM**\
-&nbsp;&nbsp;&nbsp;🧠 Exploring **AI/ML** and **Cloud Architecture**\
-&nbsp;&nbsp;&nbsp;💡 Passionate about solving real-world problems\
-&nbsp;&nbsp;&nbsp;🎯 Goal: Build products that make a difference\
-&nbsp;&nbsp;&nbsp;⚡ Fun fact: I debug with coffee
+- 🔭 Currently building **ERP System** & **LeadCRM**
+- 🧠 Exploring **AI/ML** and **Cloud Architecture**
+- 💡 Passionate about solving real-world problems
+- 🎯 Goal: Build products that make a difference
+- ⚡ Fun fact: I debug with coffee ☕
+- 📫 Reach me at **mohammad.zaheer.7779@gmail.com**
 
-<br clear="both"/>
+</td>
+<td width="45%">
+
+<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="100%" alt="coding gif"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -43,20 +52,14 @@
 
 <p align="center">
   <a href="https://github.com/zaheer7779">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=zaheer7779&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaheer7779&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+    <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=zaheer7779&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+    <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=zaheer7779&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/zaheer7779">
-    <img src="https://streak-stats.demolab.com?user=zaheer7779&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/zaheer7779">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=zaheer7779&bg_color=0D1117&color=6C63FF&line=6C63FF&point=FF6347&area_color=6C63FF&area=true&hide_border=true" alt="Activity Graph" />
+    <img width="60%" src="https://streak-stats.demolab.com?user=zaheer7779&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
   </a>
 </p>
 
@@ -85,4 +88,6 @@
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
 </p>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
+</p>
