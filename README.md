@@ -1,77 +1,140 @@
-<h1 align="center">Hi 👋, I'm Mohammad Zaheer</h1>
-<h3 align="center">A passionate Full Stack Developer from Gulbarga, Karnataka, India</h3>
-
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=zaheer7779&label=Profile%20views&color=0e75b6&style=flat" alt="zaheer7779" /> </p>
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=250&section=header&text=Mohammad%20Zaheer&fontSize=50&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Gulbarga,%20India&descAlignY=55&descSize=18&animation=twinkling&fontColor=fff)
 
 <p align="center">
   <a href="https://github.com/zaheer7779">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;React+%7C+Java+%7C+React+Native;Building+ERP+%26+LeadCRM+Systems;AI+%26+ML+Enthusiast" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=520&lines=%F0%9F%92%BB+Building+ERP+%26+LeadCRM+Systems;%F0%9F%A4%96+AI+%26+ML+Enthusiast;%E2%9A%A1+React+%7C+Java+%7C+React+Native+Developer;%F0%9F%8C%8D+Turning+Ideas+Into+Reality" alt="Typing SVG" />
   </a>
 </p>
 
----
-
-## 🚀 About Me
-
-- 🔭 I'm currently working on **ERP System** and **LeadCRM**
-
-- 🌱 I'm currently learning **AI/ML, Cloud Architecture, and Advanced System Design**
-
-- 👨‍💻 All of my projects are available at [my GitHub](https://github.com/zaheer7779)
-
-- 💬 Ask me about **React, Java, JavaScript, React Native, and Full Stack Development**
-
-- 📫 How to reach me: **mohammad.zaheer.7779@gmail.com**
-
-- ⚡ Fun fact: I love building scalable applications and exploring new technologies
-
----
-
-## 🌐 Connect with me
-
-<p align="left">
-<a href="https://twitter.com/Zaheer_7779" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Zaheer_7779" height="40" width="50" /></a>
-<a href="https://linkedin.com/in/mohammad-zaheer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Mohammad Zaheer" height="40" width="50" /></a>
-<a href="https://instagram.com/Mohammad_Zaheer_27" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Mohammad_Zaheer_27" height="40" width="50" /></a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=zaheer7779&label=Visitors&color=6C63FF&style=for-the-badge" alt="Profile Views" />
+  <a href="https://github.com/zaheer7779?tab=followers"><img src="https://img.shields.io/github/followers/zaheer7779?label=Followers&style=for-the-badge&color=6C63FF" alt="Followers" /></a>
+  <a href="https://github.com/zaheer7779?tab=repositories"><img src="https://img.shields.io/github/stars/zaheer7779?label=Stars&style=for-the-badge&color=6C63FF" alt="Stars" /></a>
 </p>
 
 ---
 
-## 🛠 Languages and Tools
+<img align="right" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="380" height="280" alt="coding gif"/>
 
-<p align="left">
-<a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="45" height="45"/> </a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45"/> </a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="45" height="45"/> </a>
-<a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="45" height="45"/> </a>
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="45" height="45"/> </a>
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="45" height="45"/> </a>
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="45" height="45"/> </a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="45" height="45"/> </a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="45" height="45"/> </a>
-<a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="45" height="45"/> </a>
-</p>
+### &nbsp;About Me
+
+&nbsp;&nbsp;&nbsp;🔭 Currently building **ERP System** & **LeadCRM**\
+&nbsp;&nbsp;&nbsp;🧠 Exploring **AI/ML** and **Cloud Architecture**\
+&nbsp;&nbsp;&nbsp;💡 Passionate about solving real-world problems\
+&nbsp;&nbsp;&nbsp;🎯 Goal: Build products that make a difference\
+&nbsp;&nbsp;&nbsp;⚡ Fun fact: I debug with coffee ☕
+
+<br clear="both"/>
 
 ---
 
-## 📊 GitHub Stats
+### 🛠️ Tech Arsenal
+
+<table align="center">
+<tr>
+<td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" />
+  <br>Java
+</td>
+<td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" />
+  <br>React
+</td>
+<td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" />
+  <br>JavaScript
+</td>
+<td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" />
+  <br>HTML5
+</td>
+<td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" />
+  <br>CSS3
+</td>
+<td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind" />
+  <br>Tailwind
+</td>
+</tr>
+<tr>
+<td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" />
+  <br>MySQL
+</td>
+<td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
+  <br>Git
+</td>
+<td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
+  <br>GitHub
+</td>
+<td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" />
+  <br>VS Code
+</td>
+<td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" />
+  <br>Postman
+</td>
+<td align="center" width="96">
+  <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" />
+  <br>Docker
+</td>
+</tr>
+</table>
+
+---
+
+### 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zaheer7779&show_icons=true&theme=tokyonight&locale=en" alt="zaheer7779" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zaheer7779&theme=tokyonight" alt="zaheer7779" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=zaheer7779&show_icons=true&theme=tokyonight&locale=en&layout=compact" alt="zaheer7779" />
+  <img src="https://raw.githubusercontent.com/zaheer7779/zaheer7779/output/github-snake-dark.svg" alt="Snake animation" />
 </p>
 
 ---
 
-## 🏆 GitHub Trophies
+### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=zaheer7779&theme=tokyonight&no-frame=true&row=1&column=7" alt="zaheer7779" />
+  <a href="https://github.com/zaheer7779">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=zaheer7779&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF&text_color=c9d1d9" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaheer7779&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=6C63FF&text_color=c9d1d9" />
+  </a>
 </p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zaheer7779&theme=radical&hide_border=true&background=0D1117&stroke=6C63FF&ring=6C63FF&fire=FF6347&currStreakLabel=6C63FF" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zaheer7779&bg_color=0D1117&color=6C63FF&line=6C63FF&point=FF6347&area_color=6C63FF&area=true&hide_border=true" alt="Activity Graph" />
+</p>
+
+---
+
+### 🏆 Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=zaheer7779&theme=radical&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" />
+</p>
+
+---
+
+### 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://linkedin.com/in/mohammad-zaheer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://twitter.com/Zaheer_7779"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>&nbsp;
+  <a href="https://instagram.com/Mohammad_Zaheer_27"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>&nbsp;
+  <a href="mailto:mohammad.zaheer.7779@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
+</p>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling)
